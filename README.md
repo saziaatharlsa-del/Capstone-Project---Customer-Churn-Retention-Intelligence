@@ -21,6 +21,8 @@ The company is losing customers and needs to identify the reasons for churn and 
 
 A synthetic B2B SaaS dataset containing 50,000 customer records with details such as industry, subscription plan, revenue, payment status, and churn status.
 
+https://huggingface.co/datasets/MPSynthetics2026/b2b-saas-churn-dataset?utm
+
 ### **5. Technologies Used**
 
 Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn and Scikit-learn.
